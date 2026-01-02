@@ -1,0 +1,138 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  background: black;
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* MAIN MOVIE CONTAINER */
+#movie {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* SCENE TEXT */
+#scene-text {
+  font-size: 2.2rem;
+  max-width: 800px;
+  line-height: 1.5;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1.5s ease, transform 1.5s ease;
+}
+
+/* ACTIVE SCENE */
+#scene-text.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* HIDDEN ELEMENT */
+.hidden {
+  display: none;
+}
+
+/* RACE AREA */
+#race-area {
+  width: 80%;
+  max-width: 900px;
+  margin-top: 30px;
+}
+
+/* RACE TITLE */
+#race-area h2 {
+  margin-bottom: 25px;
+  font-weight: normal;
+  letter-spacing: 1px;
+}
+
+/* TRACK */
+.track {
+  background: #111;
+  height: 70px;
+  margin: 20px 0;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  border: 1px solid #333;
+}
+
+/* CAR BASE */
+.car {
+  width: 55px;
+  height: 35px;
+  position: absolute;
+  top: 18px;
+  left: 0;
+  border-radius: 8px;
+  transition: transform 3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* CAR COLORS */
+.car1 {
+  background: yellow;
+}
+
+.car2 {
+  background: cyan;
+}
+
+/* START BUTTON */
+#startRace {
+  margin-top: 30px;
+  padding: 12px 30px;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 25px;
+  background: white;
+  color: black;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+#startRace:hover {
+  transform: scale(1.05);
+  background: #f1f1f1;
+}
+/* COUNTDOWN */
+#countdown {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+/* RACING EFFECT */
+.car.racing {
+  box-shadow: 0 0 25px currentColor;
+}
+
+#winner {
+  font-size: 2rem;
+  margin-top: 25px;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+#winner.show {
+  opacity: 1;
+}
+
+#prize {
+  font-size: 1.5rem;
+  margin-top: 10px;
+  color: gold;
+}
